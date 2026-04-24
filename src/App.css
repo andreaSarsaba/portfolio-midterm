@@ -1,0 +1,123 @@
+body, html, #root {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', Arial, sans-serif;
+  background: linear-gradient(to right, #cf5ccb, #a861d7);
+  color: #fff;
+  scroll-behavior: smooth;
+}
+
+main {
+  padding: 20px 0;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: rgba(0,0,0,0.85);
+  padding: 15px 50px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+}
+
+.navbar h2 {
+  font-size: 28px;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+  margin: 0;
+}
+
+.navbar ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.navbar ul li a:hover {
+  color: #a412a2;
+  transform: scale(1.1);
+}
+
+/* Sections */
+section {
+  padding: 80px 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+/* Headings */
+h1 { font-size: 36px; margin-bottom: 20px; }
+h2 { font-size: 32px; margin-bottom: 20px; text-decoration: underline 2px #ffdd59; }
+h3 { font-size: 24px; margin-bottom: 15px; color: #ffeaa7; }
+
+/* Profile Image */
+#home img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  margin: 15px auto;
+  display: block;
+  border: 3px solid #5a2090;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.5);
+  
+}
+
+/* Cards */
+.card {
+  background: rgba(0,0,0,0.6);
+  border-radius: 15px;
+  padding: 25px;
+  margin: 20px auto;
+  max-width: 800px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.6);
+}
+
+ul { padding-left: 20px; text-align: left; }
+li { font-size: 18px; margin-bottom: 8px; }
+
+/* Reflection Section */
+#reflection p { max-width: 750px; margin: 15px auto; font-size: 18px; line-height: 1.8; }
+
+/* Buttons */
+button, a.button {
+  display: inline-block;
+  padding: 12px 25px;
+  background-color: #ffdd59;
+  color: #000;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  text-decoration: none;
+  margin-top: 15px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+button:hover, a.button:hover {
+  background-color: #f10fc0;
+  transform: scale(1.05);
+}
+
+@media (max-width: 768px) {
+  .navbar { flex-direction: column; gap: 15px; }
+  section { padding: 60px 15px; }
+  h1 { font-size: 28px; }
+  h2 { font-size: 24px; }
+  h3 { font-size: 20px; }
+}
